@@ -1,1 +1,3 @@
-Welcome to the theExpeditionarium wiki!
+[theExpeditionarium](https://github.com/rapidExpedition/theExpeditionarium) is the central hub for the public, collaborative development of the concept of [Rapid Expedition](https://www.rapidexpedition.org/rapidexpedition/).  It is the front-end for the explication of the *expeditionary mode* at the core of that concept as well as the greater potential to be found in honing such.
+
+The Expeditionarium's website, [rapidexpedition.org](https://www.rapidexpedition.org/), is a [static site](https://en.wikipedia.org/wiki/Static_web_page) which is built and continuously deployed from this repository, the details of which are available on the site's [README](https://github.com/rapidExpedition/theExpeditionarium/blob/master/README.md).
